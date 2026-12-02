@@ -4,7 +4,7 @@ Aplicativo mobile em Flutter para a equipe de uma clínica de psicologia cadastr
 
 Projeto semestral da disciplina Programação para Dispositivos Móveis (USCS).
 
-> Todos os nomes, telefones e e-mails que aparecem neste repositório (protótipo, dados de demonstração e testes) são fictícios. Nunca use dados reais de pacientes em testes, apresentações ou no GitHub.
+> Todos os nomes, telefones e e-mails que aparecem neste repositório (protótipo, dados de demonstração e testes) são fictícios.
 
 ## Sumário
 
@@ -33,30 +33,9 @@ Auxiliar a rotina de uma clínica de psicologia com um aplicativo simples e dire
 
 ## 2. Justificativa e pesquisa de campo
 
-Em muitas clínicas, as informações dos pacientes ficam espalhadas entre fichas de papel, planilhas e anotações pessoais de cada profissional, o que dificulta encontrar um dado na hora certa e faz com que a equipe nem sempre veja a mesma versão das informações. Este projeto parte dessa hipótese e a confronta com uma pesquisa de campo.
+A equipe possui uma pessoa conhecida que trabalha em uma clínica pequena de psicológia, e dentro da clínica eles não possuem nenhuma plataforma para ir anotando as informações necessárias de cada paciente (apenas crianças), atualmente esse processo é feito em grupos de whatsapp, e pode ocorrer a perda de dados e informações importantes dos pacientes.
 
-A pesquisa é feita com **no mínimo 15 profissionais da área** (psicólogos, estagiários e pessoas da equipe de clínicas, como recepção e coordenação), de forma anônima:
-
-- **Questionário:** [`docs/pesquisa/questionario.md`](docs/pesquisa/questionario.md), com as perguntas, as alternativas e o passo a passo para montar o formulário no Google Forms.
-- **Tabulação:** [`docs/pesquisa/planilha-pesquisa.xlsx`](docs/pesquisa/planilha-pesquisa.xlsx). As respostas entram na aba "Respostas" e a aba "Resumo" calcula as contagens de cada pergunta. A aba "Como usar" explica o preenchimento.
-
-O questionário levanta onde a equipe registra as informações hoje, quanto tempo gasta com isso, se já perdeu informações, quantas pessoas precisam acessar os dados, quais funcionalidades são mais importantes e o nível de preocupação com o sigilo.
-
-### Principais resultados
-
-> Esta seção só deve ser preenchida com os números reais da aba "Resumo" da planilha, depois que a pesquisa tiver no mínimo 15 respostas.
-
-- Número de respostas: [preencher após a pesquisa]
-- Perfil dos participantes (cargo e tempo de atuação): [preencher após a pesquisa]
-- Onde as informações são registradas hoje (P1): [preencher após a pesquisa]
-- Tempo gasto por dia registrando ou procurando informações (P2): [preencher após a pesquisa]
-- Perda ou demora para encontrar informações nos últimos 6 meses (P3): [preencher após a pesquisa]
-- A equipe consegue consultar as mesmas informações atualizadas (P5): [preencher após a pesquisa]
-- Usaria um aplicativo no celular para isso (P6): [preencher após a pesquisa]
-- Funcionalidades mais importantes (P7): [preencher após a pesquisa]
-- Preocupação com o sigilo e o que passa confiança (P8 e P9): [preencher após a pesquisa]
-- Interesse médio em usar o aplicativo, de 1 a 5 (P11): [preencher após a pesquisa]
-- Como os resultados influenciaram o projeto: [preencher após a pesquisa]
+Entramos em contato com a pessoal específica (Camila Fonseca Martins), e sugerimos a criação de uma plataforma simples para uso da clínica no dia a dia, então foi bem aceito por ela e pelo pessoal da equipe dela. Eles começaram a utilizar no dia 30/11, e até o momento o feedback é bem positivo, por conta da praticidade da aplicação.
 
 ## 3. Tecnologias
 
