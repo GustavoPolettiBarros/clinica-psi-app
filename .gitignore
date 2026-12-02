@@ -1,0 +1,47 @@
+# ------------------------------------------------------------
+# Dados da API: contêm informações de pacientes (dados de saúde).
+# NUNCA versionar.
+# ------------------------------------------------------------
+api/data/
+*.db
+*.sqlite
+*.sqlite3
+db.json.lock
+*.json.lock
+*.json.*.tmp
+*.tmp
+*.bak
+
+# Node.js
+node_modules/
+api/node_modules/
+npm-debug.log*
+
+# Flutter / Dart (o pubspec.lock fica no repositório de propósito)
+app/build/
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.packages
+app/.pub-cache/
+app/.pub/
+app/migrate_working_dir/
+
+# Android (arquivos locais e chaves de assinatura)
+app/android/local.properties
+app/android/.gradle/
+app/android/key.properties
+app/android/**/*.jks
+app/android/**/*.keystore
+
+# IDEs e editores
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Logs e arquivos do sistema
+*.log
+.DS_Store
+Thumbs.db

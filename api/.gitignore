@@ -1,0 +1,5 @@
+# Banco de dados local (contém dados de pacientes, nunca versionar)
+data/
+*.tmp
+*.lock
+node_modules/

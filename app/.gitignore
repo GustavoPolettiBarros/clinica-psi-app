@@ -1,0 +1,30 @@
+# Arquivos gerados pelo Flutter/Dart (não vão para o repositório).
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+*.log
+.DS_Store
+migrate_working_dir/
+
+# Android
+/android/app/debug
+/android/app/profile
+/android/app/release
+**/android/local.properties
+**/android/.gradle
+**/android/key.properties
+**/android/**/*.jks
+**/android/**/*.keystore
+
+# Símbolos e mapas de build
+app.*.symbols
+app.*.map.json

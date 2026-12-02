@@ -1,0 +1,9 @@
+# Análise estática do projeto: usa as regras recomendadas do Flutter.
+# Para conferir o código, rode "flutter analyze" dentro da pasta app.
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - web/**
+    - windows/**
+include: package:flutter_lints/flutter.yaml
